@@ -1,8 +1,13 @@
 # Lanternfall: Warden of the Ember Vale
 
+[![make.fun · best-survival-game-20261130-2200](https://make.fun/badge/best-survival-game-20261130-2200.svg)](https://make.fun/bounty/best-survival-game-20261130-2200?utm_source=github&utm_medium=readme&utm_campaign=best-survival-game-20261130-2200)
+[![rank](https://make.fun/badge/best-survival-game-20261130-2200/Huntter12/survival-game-20261130/rank.svg)](https://make.fun/bounty/best-survival-game-20261130-2200/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=best-survival-game-20261130-2200)
+[![reward](https://make.fun/badge/best-survival-game-20261130-2200/Huntter12/survival-game-20261130/reward.svg)](https://make.fun/bounty/best-survival-game-20261130-2200?utm_source=github&utm_medium=readme&utm_campaign=best-survival-game-20261130-2200)
+
 A top-down 2D survival game for the make.fun campaign
-`best-survival-game-20261130-2200`. You are the Warden of an ash vale: gather
-wood, stone, ember-shards, berries and fiber by day, craft torches, campfires,
+[best-survival-game-20261130-2200](https://make.fun/bounty/best-survival-game-20261130-2200).
+You are the Warden of an ash vale: gather wood, stone, ember-shards, berries
+and fiber by day, craft torches, campfires,
 lantern posts, spike walls, cooked meals and bandages — and keep the lanterns
 lit, because at night the Gloomwisps come out of the dark and they hate the
 light. Survive until dawn. Raise 2 lanterns.
